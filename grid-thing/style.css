@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(118, 118, 141);
+}
+
+.gridContainer {
+  padding: 1rem;
+  background-color: rgb(42, 42, 52);
+  border-radius: 1rem;
+}
+
+#grid {
+  width: 400px;
+  height: 400px;
+  background-color: rgb(42, 42, 52);
+  display: flex;
+  flex-wrap: wrap;
+  border: 1px solid rgb(168, 148, 207);
+}
+
+.gridPixel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 10%;
+  height: 10%;
+  border: 1px solid rgb(168, 148, 207);
+}
+
+.gridPixel:hover{
+    border: 3px solid rgb(255, 33, 177);
+}
+
+.pixelDataContainer{
+    background-color: rgb(52, 52, 64);
+    padding: 1rem;
+    position: absolute;
+    left: 0;
+    top: 0;
+    margin: 1rem;
+    border-radius: 1rem;
+}
+
+#pixelData{
+    border-radius: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    width: 136px;
+    height: 136px;
+    gap: 0.5rem;
+}
+
+.displayPixel{
+    width: 40px;
+    height: 40px;
+    border-radius: 0.5rem;
+    border: 3px solid rgb(168, 148, 207);
+}

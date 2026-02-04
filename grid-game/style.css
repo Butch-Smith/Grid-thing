@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: calibri;
+}
+
+main {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(118, 118, 141);
+}
+
+.gridContainer {
+  padding: 1rem;
+  background-color: rgb(42, 42, 52);
+  border-radius: 1rem;
+  display: none;
+}
+
+#grid {
+  width: 400px;
+  height: 400px;
+  background-color: rgb(42, 42, 52);
+  display: flex;
+  flex-wrap: wrap;
+  border: 1px solid rgb(168, 148, 207);
+}
+
+.gridPixel {
+  width: 10%;
+  height: 10%;
+  border: 1px solid rgb(168, 148, 207);
+}
+
+.gridPixel:hover {
+  border: 3px solid rgb(255, 33, 177);
+}
+
+.pixelDataContainer {
+  background-color: rgb(52, 52, 64);
+  border: rgb(255, 255, 255) solid 10px;
+}
+
+#pixelData {
+  border-radius: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  width: 400px;
+  height: 400px;
+}
+
+.displayPixel {
+  width: 20%;
+  height: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+}
+
+#startScreen {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  background-color: rgb(42, 42, 52);
+  padding: 2rem;
+  border-radius: 1rem;
+}
+
+#gameScreen {
+  display: none;
+}
+
+#levelPreviewContainer{
+    display: none;
+}
+
+#levelPreview {
+  width: 384px;
+  height: 384px;
+  display: flex;
+  flex-wrap: wrap;
+  border: solid black 32px;
+  border-radius: 1rem;
+}
+
+#levelSelect {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  height: 384px;
+  overflow-y: scroll;
+  width: fit-content;
+}
+
+#levelSelect::-webkit-scrollbar{
+    display: none;
+}
+
+.levelBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 500px;
+  padding: 1rem;
+  background-color: rgba(0, 0, 0, 0.4);
+  border: rgba(0, 0, 0, 0) solid 2px;
+  border-radius: 1rem;
+}
+
+.levelBlock:hover {
+  border: white solid 2px;
+}
+
+.titleContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.levelBlock h2 {
+  color: white;
+  font-size: 30px;
+}
+
+.levelBlock h3{
+    font-size: 20px;
+}
+
+.buttonContainer {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.levelBlock button{
+    padding: 0.5rem 1rem;
+    background-color: rgba(0, 0, 0, 0.4);
+    border: white solid 2px;
+    color: white;
+    font-size: 20px;
+    border-radius: 1000000000000px;
+    cursor: pointer;
+}
+
+.previewTile {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.previewTile img {
+  width: 100%;
+  height: 100%;
+}
+
+.goalTile{
+    color: #ffff69;
+    font-size: 46px;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid Maker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="uiContainer">
+        <input value="Unnamed level" id="gridTitle" placeholder="Level title..." type="text" />
+        <div>
+          <h2>Current item:</h2>
+          <select onchange="setSelectedItem()" id="itemSelector">
+            <option value="player">Player</option>
+            <option value="wall">Wall</option>
+            <option value="goal">Goal</option>
+            <option value="empty">Empty</option>
+          </select>
+        </div>
+        <button onclick="saveGrid()">Save level</button>
+      </section>
+      <section class="gridContainer">
+        <div id="grid"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
